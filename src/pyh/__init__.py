@@ -1,2 +1,4 @@
+from .nit import *
 def main() -> None:
-    print("Hello from pyh!")
+    print("Привет Винни Пух")
+    trans()
